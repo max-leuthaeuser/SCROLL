@@ -10,7 +10,7 @@ trait Dependencies {
     val scalaVersion     = "3.9.0"
     val zioVersion       = "2.1.27"
     val scalatestVersion = "3.2.20"
-    val chocoVersion     = "6.0.2"
+    val chocoVersion     = "6.0.3"
     val guavaVersion     = "33.8.0-jre"
     val emfcommonVersion = "2.47.0"
     val emfecoreVersion  = "2.44.0"
