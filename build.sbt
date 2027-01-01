@@ -84,7 +84,9 @@ lazy val tests = project
     commonSettings,
     publish / skip := true,
     Test / fork    := true,
-    Test / javaOptions ++= Seq("--add-opens", "java.base/java.lang=ALL-UNNAMED"),
+    Test / javaOptions ++= Seq("--add-opens", "java.base/java.lang=ALL-UNNAMED") ++
+      (if (sys.props("java.specification.version").toInt >= 26) Seq("--enable-final-field-mutation=ALL-UNNAMED")
+       else Seq.empty),
     Test / testOptions := Seq(
       Tests.Argument(
         TestFrameworks.ScalaTest,
