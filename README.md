@@ -74,7 +74,7 @@ Releases are published to the [Sonatype Central Portal](https://central.sonatype
 
 - A [Central Portal](https://central.sonatype.com/) account with access to the `com.github.max-leuthaeuser` namespace
 - A [GPG key](https://central.sonatype.org/publish/requirements/gpg/) on your machine (`gpg` must be on your `PATH`)
-- JDK 17+ and sbt 1.12+ (see `project/build.properties`)
+- JDK 17+ (JDK 27, the latest, is what CI uses) and sbt 2.1+ (see `project/build.properties`)
 
 ### One-time credential setup
 
